@@ -107,3 +107,7 @@ Copy `starter/` into a **private** repository before adding personal data. Then 
 This is an architecture reference and starter skeleton, not a hosted assistant or turnkey deployment.
 
 MIT licensed.
+
+---
+
+<p align="right"><a href="https://briandherbert.github.io/weekly-math-challenge/">🧩 電算謎</a></p>
